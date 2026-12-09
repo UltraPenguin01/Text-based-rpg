@@ -1,4 +1,4 @@
-This is a fully text based rpg that is coded in python.
+This is a fully text based rpg that is coded in python that is absolutely nowhere near done.
 
 Todo:
 Add all the initial options
