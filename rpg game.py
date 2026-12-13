@@ -22,7 +22,7 @@ def merchantcity():
     
     print("You enter the merchant's shop, you see some skins, food and junk across the entire room.")
     print("The merchant notices you eyeing the indiviual items on their walls, and asks if you want anything to buy or sell")
-    print("\nYou have " + playergold + " gold.\n")
+    print("\nYou have " + str(playergold) + " gold.\n")
     print("1. Armour, tools , weapons (Can be upgraded)")
     print("2. Aid/consumables")
     print("3. Misc/junk")
@@ -54,6 +54,7 @@ def merchantcity():
 
 
 def playerchoicedef():
+    global playerlocation
     print("What would you like to do? (type the number)")
     print("1. Open your inventory")
     print("2. Check the map")
@@ -72,9 +73,9 @@ def playerchoicedef():
         print("\nWhat would you like to do?")
         playerchoiceinv = input("")
         if playerchoiceinv == "4":
-            playerchoicedef
+            playerchoicedef()
     elif playerchoice == "2":
-        if playerlocation == "0":
+        if playerlocation == '0':
             print("")
             print("Where would you like to go?")
             print("\n1. Visit the merchant")
